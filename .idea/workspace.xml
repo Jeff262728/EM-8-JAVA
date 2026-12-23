@@ -1,0 +1,169 @@
+<?xml version="1.0" encoding="UTF-8"?>
+<project version="4">
+  <component name="ChangeListManager">
+    <list default="true" id="efa0e14f-440b-4c24-8832-29be5bc2229d" name="Changes" comment="" />
+    <option name="SHOW_DIALOG" value="false" />
+    <option name="HIGHLIGHT_CONFLICTS" value="true" />
+    <option name="HIGHLIGHT_NON_ACTIVE_CHANGELIST" value="false" />
+    <option name="LAST_RESOLUTION" value="IGNORE" />
+  </component>
+  <component name="FileTemplateManagerImpl">
+    <option name="RECENT_TEMPLATES">
+      <list>
+        <option value="SimpleSourceFile" />
+        <option value="Class" />
+      </list>
+    </option>
+  </component>
+  <component name="Git.Settings">
+    <option name="RECENT_GIT_ROOT_PATH" value="$PROJECT_DIR$" />
+  </component>
+  <component name="NextEditCompletionFeaturesState">
+    <decayedCancelled>
+      <entry key="MS100" value="1.0" />
+      <entry key="MS500" value="1.000000000000325" />
+      <entry key="S2" value="1.0007551233764211" />
+      <entry key="S5" value="1.0563906586911835" />
+      <entry key="S10" value="1.2374814143978985" />
+      <entry key="S30" value="1.6434996484099336" />
+      <entry key="S60" value="1.9454674709498954" />
+      <entry key="M2" value="2.3350757883925573" />
+      <entry key="M5" value="2.9523594196155933" />
+      <entry key="M10" value="3.363188199697989" />
+      <entry key="M15" value="3.5441715652222743" />
+      <entry key="M30" value="3.754507904129875" />
+      <entry key="H1" value="3.872452016880203" />
+      <entry key="H2" value="3.9349702403818645" />
+      <entry key="H4" value="3.967163975535863" />
+      <entry key="D1" value="3.994482100397765" />
+      <entry key="W1" value="3.999210612730458" />
+    </decayedCancelled>
+    <decayedSelected>
+      <entry key="MS100" value="0.0" />
+      <entry key="MS500" value="6.329004103074184E-195" />
+      <entry key="S2" value="2.820550269015684E-49" />
+      <entry key="S5" value="3.8030631567930654E-20" />
+      <entry key="S10" value="1.9501443938316634E-10" />
+      <entry key="S30" value="5.799033126414739E-4" />
+      <entry key="S60" value="0.02408118171189848" />
+      <entry key="M2" value="0.1551811255014555" />
+      <entry key="M5" value="0.4746085513791305" />
+      <entry key="M10" value="0.6889183923942883" />
+      <entry key="M15" value="0.7800309824309166" />
+      <entry key="M30" value="0.8831936268061024" />
+      <entry key="H1" value="0.939783819187212" />
+      <entry key="H2" value="0.9694244783309384" />
+      <entry key="H4" value="0.9845935599682432" />
+      <entry key="D1" value="0.9974156198687362" />
+      <entry key="W1" value="0.9996303932633365" />
+    </decayedSelected>
+    <decayedShown>
+      <entry key="MS100" value="8.231806349783973E-11" />
+      <entry key="MS500" value="0.009618315729551416" />
+      <entry key="S2" value="0.3139026233653516" />
+      <entry key="S5" value="0.6843372923541393" />
+      <entry key="S10" value="1.0290787543073434" />
+      <entry key="S30" value="1.565551415494232" />
+      <entry key="S60" value="1.9202044355344876" />
+      <entry key="M2" value="2.4549767725535996" />
+      <entry key="M5" value="3.405960840273943" />
+      <entry key="M10" value="4.0395528513400745" />
+      <entry key="M15" value="4.315266915172437" />
+      <entry key="M30" value="4.6329159118263235" />
+      <entry key="H1" value="4.809756304185846" />
+      <entry key="H2" value="4.903132286247094" />
+      <entry key="H4" value="4.951120524217047" />
+      <entry key="D1" value="4.991790735699597" />
+      <entry key="W1" value="4.998825702352977" />
+    </decayedShown>
+  </component>
+  <component name="ProjectColorInfo">{
+  &quot;associatedIndex&quot;: 6,
+  &quot;fromUser&quot;: false
+}</component>
+  <component name="ProjectId" id="3No6smp8PwtlWBuDwKNPQGCrYv1" />
+  <component name="ProjectViewState">
+    <option name="hideEmptyMiddlePackages" value="true" />
+    <option name="showLibraryContents" value="true" />
+  </component>
+  <component name="PropertiesComponent"><![CDATA[{
+  "keyToString": {
+    "Application.Main.executor": "Run",
+    "Application.Usuario.executor": "Run",
+    "ModuleVcsDetector.initialDetectionPerformed": "true",
+    "RunOnceActivity.ShowReadmeOnStart": "true",
+    "RunOnceActivity.typescript.service.memoryLimit.init": "true",
+    "git-widget-placeholder": "master",
+    "kotlin-language-version-configured": "true",
+    "onboarding.tips.debug.path": "C:/Users/user/Downloads/filmIA/usuario/src/Main.java"
+  }
+}]]></component>
+  <component name="RunManager" selected="Application.Usuario">
+    <configuration name="Main" type="Application" factoryName="Application" temporary="true" nameIsGenerated="true">
+      <option name="UNNAMED_CLASS_CONFIGURATION" value="true" />
+      <option name="MAIN_CLASS_NAME" value="Main" />
+      <module name="usuario" />
+      <method v="2">
+        <option name="Make" enabled="true" />
+      </method>
+    </configuration>
+    <configuration name="Usuario" type="Application" factoryName="Application" temporary="true" nameIsGenerated="true">
+      <option name="MAIN_CLASS_NAME" value="Usuario" />
+      <module name="usuario" />
+      <method v="2">
+        <option name="Make" enabled="true" />
+      </method>
+    </configuration>
+    <recent_temporary>
+      <list>
+        <item itemvalue="Application.Usuario" />
+        <item itemvalue="Application.Main" />
+      </list>
+    </recent_temporary>
+  </component>
+  <component name="SharedIndexes">
+    <attachedChunks>
+      <set>
+        <option value="bundled-jdk-30f59d01ecdd-20b81b3600b3-intellij.indexing.shared.core-IU-263.8311.190" />
+        <option value="bundled-js-predefined-d6986cc7102b-9f26556bf277-JavaScript-IU-263.8311.190" />
+      </set>
+    </attachedChunks>
+  </component>
+  <component name="TaskManager">
+    <task active="true" id="Default" summary="Default task">
+      <changelist id="efa0e14f-440b-4c24-8832-29be5bc2229d" name="Changes" comment="" />
+      <created>1797901282228</created>
+      <option name="number" value="Default" />
+      <option name="presentableId" value="Default" />
+      <updated>1797901282228</updated>
+    </task>
+    <servers />
+  </component>
+  <component name="TypeScriptGeneratedFilesManager">
+    <option name="version" value="3" />
+  </component>
+  <component name="XDebuggerManager">
+    <breakpoint-manager>
+      <breakpoints>
+        <line-breakpoint enabled="true" suspend="NONE" type="java-line">
+          <url>file://$PROJECT_DIR$/src/usuario.java</url>
+          <line>30</line>
+          <log-expression expression="&quot;\nExibindo nome:&quot;" language="JAVA" />
+          <placement>INTER_LINE</placement>
+          <option name="timeStamp" value="2" />
+        </line-breakpoint>
+        <line-breakpoint enabled="true" suspend="NONE" type="java-line">
+          <url>file://$PROJECT_DIR$/src/usuario.java</url>
+          <line>44</line>
+          <placement>INTER_LINE</placement>
+          <option name="timeStamp" value="3" />
+        </line-breakpoint>
+        <line-breakpoint enabled="true" type="java-line">
+          <url>file://$PROJECT_DIR$/src/usuario.java</url>
+          <line>3</line>
+          <option name="timeStamp" value="4" />
+        </line-breakpoint>
+      </breakpoints>
+    </breakpoint-manager>
+  </component>
+</project>
